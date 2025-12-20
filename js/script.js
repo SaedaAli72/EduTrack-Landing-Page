@@ -34,3 +34,4 @@ const section = document.getElementById("testimonials");
       section.style.backgroundColor = `#${hex}${hex}${hex}`;
     }
   });
+  

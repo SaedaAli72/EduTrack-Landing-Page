@@ -206,6 +206,7 @@ footer li {
     padding: 10px 0;
 }
 
+
 @media screen and (max-width: 550px) {
     .nav-btn {
         padding: 10px;
@@ -242,6 +243,14 @@ footer li {
     p,
     li {
         font-size: 18px !important;
+    }
+     #loginModal .modal-dialog {
+        max-width: 300px; 
+        margin: 1.5rem auto;
+    }
+
+    #loginModal .modal-content {
+        padding: 1rem;
     }
 }
 
